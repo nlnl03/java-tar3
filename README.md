@@ -75,3 +75,6 @@ Choose `1` for Knock Knock jokes, `2` for registration, or `3` to quit.
 ## Author
 
 **Noam Lavi** · [GitHub](https://github.com/nlnl03)
+
+
+**Nadav Meir** · [GitHub](https://github.com/nadavxmeir)
